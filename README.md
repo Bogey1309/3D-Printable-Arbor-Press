@@ -10,6 +10,9 @@ I have designed it so that it is fully 3D printable, with tolerances and build v
 
 <img width="1414" height="2000" alt="ARBORPRESS3" src="https://github.com/user-attachments/assets/e8e7682d-95dd-40e5-b251-b120d3a30711" />
 
+**Disclaimer!**:
+I have not tested the structural strength of this; it is purely a CAD model and there are chances it might not work perfectly or break in real life when manufactured using FDM printing. It is very likely you will damage it while trying to squish something really hard. 
+
 
 # Assembly
 
